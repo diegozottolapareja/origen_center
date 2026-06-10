@@ -8,6 +8,7 @@ import { SplashScreen } from '@/components/SplashScreen'
 import { OptionCard } from '@/components/OptionCard'
 import { appConfig, type Role } from '@/config/appConfig'
 import logo from '/logo.svg'
+const splashImage = '/splash.svg'
 import ForgotPassword from './ForgotPassword'
 
 // ─── Demo mode: role selector ─────────────────────────────────────────────────
@@ -256,7 +257,7 @@ export default function Login() {
 
       <AnimatePresence mode="wait">
         {showSplash ? (
-          <SplashScreen logo={logo} appName={appConfig.APP_NAME} tagline={appConfig.APP_TAGLINE} />
+          <SplashScreen logo={splashImage} appName={appConfig.APP_NAME} tagline={appConfig.APP_TAGLINE} />
         ) : (
           <motion.div
             key="login"
@@ -266,8 +267,7 @@ export default function Login() {
             className="w-full max-w-md z-10"
           >
             <div className="text-center mb-10">
-              <img src={logo} alt={appConfig.APP_NAME} className="w-48 h-auto rounded-2xl mx-auto mb-4" />
-              <p className="text-white/50 text-sm tracking-wide">Bienvenido</p>
+              <img src={splashImage} alt={appConfig.APP_NAME} className="w-56 h-auto rounded-3xl mx-auto mb-4 drop-shadow-[0_0_24px_rgba(99,102,241,0.4)]" />
             </div>
 
             {appConfig.DEMO_MODE ? <DemoLogin /> : <RealLogin />}

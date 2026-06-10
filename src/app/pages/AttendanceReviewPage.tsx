@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { CheckCircle2, XCircle, ChevronDown, ChevronUp } from 'lucide-react'
 import { motion, AnimatePresence } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { ConfirmModal } from '@/components/ConfirmModal'
 import { MOCK_ASISTENCIAS, ESTADO_ASISTENCIA_CONFIG, type Asistencia } from '@/modules/fitness'
 
@@ -179,6 +180,7 @@ export default function AttendanceReviewPage() {
         confirmLabel="Confirmar"
         onConfirm={() => confirmKey && saveGroup(confirmKey)}
       />
+      <AppBottomNav />
     </div>
   )
 }

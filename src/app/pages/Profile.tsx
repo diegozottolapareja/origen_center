@@ -1,7 +1,8 @@
 import { useNavigate } from 'react-router'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { useAuth } from '../contexts/AuthContext'
-import { ArrowLeft, Camera, Mail, Phone, MapPin, Briefcase, LogOut, Bell, Lock, User as UserIcon } from 'lucide-react';
+import { ArrowLeft, Camera, Mail, Phone, MapPin, LogOut, Bell, Lock, User as UserIcon } from 'lucide-react';
 import { motion } from 'motion/react';
 
 interface ProfileProps {
@@ -67,7 +68,7 @@ export default function Profile({ role }: ProfileProps) {
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background pb-24">
       <AppHeader
         variant="brand"
         left={
@@ -148,17 +149,7 @@ export default function Profile({ role }: ProfileProps) {
               </div>
             </div>
 
-            <div className="flex items-center gap-4 p-4 bg-muted/30 rounded-xl">
-              <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                <Briefcase className="w-5 h-5 text-primary" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className="text-sm text-muted-foreground mb-1">Bodega</p>
-                <p className="text-dark-graphite">{data.winery}</p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-4 p-4 bg-muted/30 rounded-xl">
+<div className="flex items-center gap-4 p-4 bg-muted/30 rounded-xl">
               <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
                 <MapPin className="w-5 h-5 text-primary" />
               </div>
@@ -215,6 +206,7 @@ export default function Profile({ role }: ProfileProps) {
           <span>Cerrar Sesión</span>
         </motion.button>
       </main>
+      <AppBottomNav />
     </div>
   );
 }

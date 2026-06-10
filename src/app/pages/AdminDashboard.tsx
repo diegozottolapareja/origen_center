@@ -4,6 +4,7 @@ import {
 } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { KPICard } from '@/components/KPICard'
 import { appConfig } from '@/config/appConfig'
 import { MOCK_CLASES } from '@/modules/fitness'
@@ -95,6 +96,7 @@ export default function AdminDashboard() {
         </div>
 
       </main>
+      <AppBottomNav />
     </div>
   )
 }

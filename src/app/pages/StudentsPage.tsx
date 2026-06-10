@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Search, Phone, Calendar } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { MOCK_ALUMNOS, ESTADO_ALUMNO_CONFIG, MEMBRESIA_CONFIG, type EstadoAlumno } from '@/modules/fitness'
 
 const FILTER_OPTIONS: Array<{ label: string; value: EstadoAlumno | 'all' }> = [
@@ -110,6 +111,7 @@ export default function StudentsPage() {
           )}
         </div>
       </main>
+      <AppBottomNav />
     </div>
   )
 }

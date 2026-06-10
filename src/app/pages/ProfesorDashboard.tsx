@@ -1,7 +1,8 @@
 import { useNavigate } from 'react-router'
-import { CalendarDays, ClipboardCheck, ChevronRight, Clock, Users, CheckCircle2 } from 'lucide-react'
+import { CalendarDays, ClipboardCheck, ChevronRight, Clock, Users, CheckCircle2, User } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { KPICard } from '@/components/KPICard'
 import { useAuth } from '@/app/contexts/AuthContext'
 import { MOCK_CLASES, MOCK_ASISTENCIAS, TIPO_CLASE_CONFIG, ESTADO_CLASE_CONFIG } from '@/modules/fitness'
@@ -37,6 +38,14 @@ export default function ProfesorDashboard() {
             <h1 className="text-xl text-white">Buen día, {user?.name?.split(' ')[0]}</h1>
             <p className="text-sm text-white/80">Tus clases de hoy</p>
           </div>
+        }
+        right={
+          <button
+            onClick={() => navigate('/profile')}
+            className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center hover:bg-white/30 transition-colors"
+          >
+            <User className="w-5 h-5 text-white" />
+          </button>
         }
       />
 
@@ -151,6 +160,7 @@ export default function ProfesorDashboard() {
           </div>
         </motion.section>
       </main>
+      <AppBottomNav />
     </div>
   )
 }

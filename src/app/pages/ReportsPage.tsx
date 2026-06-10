@@ -1,6 +1,7 @@
 import { Download, TrendingUp, Users, CalendarDays, ClipboardCheck } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { KPICard } from '@/components/KPICard'
 import { toast } from 'sonner'
 import { MOCK_CLASES, MOCK_ALUMNOS, MOCK_ASISTENCIAS, TIPO_CLASE_CONFIG } from '@/modules/fitness'
@@ -88,6 +89,7 @@ export default function ReportsPage() {
           </button>
         </motion.div>
       </main>
+      <AppBottomNav />
     </div>
   )
 }

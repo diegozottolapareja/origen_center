@@ -6,6 +6,7 @@ import { PrivateRoute } from './components/PrivateRoute'
 import { OfflineBanner } from '@/components/OfflineBanner'
 import { InstallBanner } from '@/components/InstallBanner'
 import { UpdateBanner } from '@/components/UpdateBanner'
+import { AppBottomNav } from '@/components/AppBottomNav'
 
 // Auth & shell
 import Login from './pages/Login'

@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router'
 import { CheckCircle2, XCircle, Clock, ChevronDown } from 'lucide-react'
 import { motion, AnimatePresence } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { ConfirmModal } from '@/components/ConfirmModal'
 import {
   MOCK_CLASES, MOCK_ASISTENCIAS, MOCK_ALUMNOS,
@@ -217,6 +218,7 @@ export default function AttendancePage() {
         confirmLabel="Guardar"
         onConfirm={handleSave}
       />
+      <AppBottomNav />
     </div>
   )
 }

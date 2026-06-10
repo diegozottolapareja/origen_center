@@ -1,7 +1,8 @@
 import { useNavigate } from 'react-router'
-import { BarChart3, CalendarDays, Users, TrendingUp, ClipboardCheck, Award } from 'lucide-react'
+import { BarChart3, CalendarDays, Users, TrendingUp, ClipboardCheck, Award, User } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { KPICard } from '@/components/KPICard'
 import { MetricCard } from '@/components/MetricCard'
 import { MOCK_CLASES, MOCK_ALUMNOS, MOCK_ASISTENCIAS, MOCK_PROFESORES, TIPO_CLASE_CONFIG } from '@/modules/fitness'
@@ -46,6 +47,14 @@ export default function ManagerDashboard() {
             <h1 className="text-xl text-white">Dashboard Manager</h1>
             <p className="text-sm text-white/80">Métricas en tiempo real</p>
           </div>
+        }
+        right={
+          <button
+            onClick={() => navigate('/profile')}
+            className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center hover:bg-white/30 transition-colors"
+          >
+            <User className="w-5 h-5 text-white" />
+          </button>
         }
       />
 
@@ -123,6 +132,7 @@ export default function ManagerDashboard() {
           </div>
         </motion.section>
       </main>
+      <AppBottomNav />
     </div>
   )
 }

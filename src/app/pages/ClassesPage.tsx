@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Search, Clock, Users, MapPin } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { PermissionGuard } from '@/app/components/PermissionGuard'
 import { MOCK_CLASES, TIPO_CLASE_CONFIG, ESTADO_CLASE_CONFIG, type TipoClase } from '@/modules/fitness'
 
@@ -132,6 +133,7 @@ export default function ClassesPage() {
           </button>
         </PermissionGuard>
       </main>
+      <AppBottomNav />
     </div>
   )
 }

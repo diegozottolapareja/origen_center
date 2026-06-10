@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router'
 import { ChevronLeft, ChevronRight, Clock, Users, MapPin } from 'lucide-react'
 import { motion } from 'motion/react'
 import { AppHeader } from '@/components/AppHeader'
+import { AppBottomNav } from '@/components/AppBottomNav'
 import { useAuth } from '@/app/contexts/AuthContext'
 import { MOCK_CLASES, MOCK_PROFESORES, TIPO_CLASE_CONFIG, ESTADO_CLASE_CONFIG, type Clase } from '@/modules/fitness'
 
@@ -169,6 +170,7 @@ export default function SchedulePage() {
           </button>
         )}
       </main>
+      <AppBottomNav />
     </div>
   )
 }
